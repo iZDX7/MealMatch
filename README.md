@@ -13,7 +13,7 @@ Canteen supervisors need to estimate appropriate daily preparation quantities. C
 ## Project Links
 
 - **Website preview:** [MealMatch preview](https://id-preview--e5eebc11-385f-4f15-ba71-beb6c81549d5.lovable.app/)
-- **Analysis notebook:** [MealMatch Canteen Food Waste (Google Colab)](https://colab.research.google.com/drive/1T0dccbSH1sfRUEFeD9SXQHzXtfdpL3Wa)
+- **Analysis notebook:** [MealMatch Canteen Food Waste (Google Colab)](https://colab.research.google.com/drive/1T0dccbSH1sfRUEFeD9SXQHzXtfdpL3Wa?usp=sharing)
 - **Project Drive folder:** [MealMatch Project](https://drive.google.com/drive/folders/1RNdsFUWrOdH5Xbdx5JJaz4bh_ucBDGRn)
 - **Original data source:** [Canteen food waste Google Sheet](https://docs.google.com/spreadsheets/d/1RTmD55FbzxsmecX5Tmq-bhOc9wt6k1xjEJqzWzeaGA4/edit)
 
@@ -35,9 +35,7 @@ The supplied cleaned CSV and the notebook-generated cleaned output differ for th
 
 Group: **HADR**
 
-The notebook identifies the following roles; member names are not available in the reviewed copy:
-
-- Data Lead
-- Data Analyst
-- Website Designer
-- Story and Poster Lead
+- Zeyad Al-Mashoq — Website Designer
+- Eyad Al-Mashoq — Data Analyst
+- Ibrahim Al-Mashari — Data Lead
+- Hussein Al-Mousa — Story
